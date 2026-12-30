@@ -15,3 +15,6 @@ https://www.kaggle.com/datasets/tharindumadhusanka9/paddy-cultivation-statics-in
 
 ## Acknowledgements
 Data: Department of Census and Statistics, Sri Lanka (via Kaggle).
+
+## Published dataset
+https://www.kaggle.com/datasets/sudeshkavinda/sri-lanka-paddy-yield-by-district-2005-2023
